@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED_MARKET_v3.onion</title>
+    <style>
+        /* Estética Deep Web: Fondo negro absoluto y fuentes monoespaciadas */
+        body {
+            background-color: #050505;
+            color: #d1d1d1;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-transform: uppercase;
+        }
+
+        /* Efecto de glitch sutil para el fondo */
+        .container {
+            text-align: center;
+            border: 1px solid #333;
+            padding: 50px;
+            background: rgba(10, 10, 10, 0.9);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #ff0000;
+            font-size: 2.5rem;
+            letter-spacing: 10px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px #550000;
+            animation: flicker 0.2s infinite alternate;
+        }
+
+        .order-box {
+            border: 2px solid #ff0000;
+            padding: 20px;
+            display: inline-block;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .order-box:hover {
+            background-color: #ff0000;
+            color: #000;
+            box-shadow: 0 0 30px #ff0000;
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .warning {
+            color: #555;
+            font-size: 0.7rem;
+            margin-top: 40px;
+            letter-spacing: 2px;
+        }
+
+        /* Animación de parpadeo para el título "aterrador" */
+        @keyframes flicker {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 0.9; }
+        }
+
+        /* Scanline effect para dar toque de monitor viejo */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 4px, 3px 100%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>PEDIDO DE CONTRATO</h1>
+        
+        <div class="order-box">
+            <div class="icon">✉</div>
+            <div class="message">
+                Envía tu pedido, estará listo en 40 minutos
+            </div>
+        </div>
+
+        <p class="warning">NO SE ACEPTAN CANCELACIONES. RASTREO DE IP ACTIVO.</p>
+    </div>
+
+</body>
+</html>
